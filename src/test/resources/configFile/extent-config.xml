@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<extentreports>
+    <configuration>
+        <!--- report Name --> <!-- standard, dark -->
+        <theme>dark</theme>
+
+        <!--- Document encoding --> <!-- UTF-8 -->
+        <encoding>UTF-8</encoding>
+
+
+        <!--- protocol for script and stylesheets --> <!-- default to https -->
+        <protocol>https</protocol>
+
+        <!--- title of the report -->
+        <documentTitle>CRM Automation Report</documentTitle>
+
+        <!--- report Name - displayed at top -->
+
+        <reportName>CRM Automation Report</reportName>
+
+        <testViewChartLocation>bottom</testViewChartLocation>
+
+
+        <!--- global date format override --> <!-- defaults to yyyy-MM-dd -->
+        <dateFormate>yyyy-MM-dd</dateFormate>
+
+        <!--- global time format override --> <!-- defaults to HH:mm:ss -->
+        <dateFormate>HH:mm:ss</dateFormate>
+
+        <!--- custom javascript -->
+        <scripts>
+            <![CDATA[
+                 $(document).ready(function(){
+
+                 });
+            ]]>
+        </scripts>
+
+        <!--- custom styles -->
+        <styles>
+            <![CDATA[
+
+            ]]>
+        </styles>
+    </configuration>
+</extentreports>

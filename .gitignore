@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+*.iml
+target/
+.classpath
+settings/
+reports/
+.project
+test-output/
+FacturaElectronicaError.txt
+extent.properties
